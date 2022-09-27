@@ -1,5 +1,8 @@
 CSC-4081 Computer Applications Practicum I
 
+# Project Proposal: Energy Made Easy
+## Nathan Short
+
 # <u> 1. Purpose and Scope </u>
 
 The purpose of this system is to help make renewable energy options more understandable. This system will be a web application, so it will be in a web-browser environment with some server-side functionality. Likely users of the system might be civil engineers, architects, or contractors building any type of building, complex, or energy farm. Other potential users could be individuals who wish to better understand renewable energy, do research, or plan out their own personal renewable energy system. The goal of this project is to deliver a functional prototype to evaluate the concept of this project.
