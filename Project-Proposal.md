@@ -1,6 +1,5 @@
 # Project Proposal: Energy Made Easy
 ### Nathan Short
-### CSC-4081 Computer Applications Practicum I
 
 # <u> 1. Purpose and Scope </u>
 
