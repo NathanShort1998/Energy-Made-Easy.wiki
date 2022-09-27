@@ -14,8 +14,12 @@ Finally, the system will display the final amount of energy created in Kilowatt 
 
 # <u> 3. Constraints </u>
 
-..*
-..*
-..*
-..*
+..* Purchasing new hardware and software will not be a limiting factor in the development process. However, I will require more expertise when formulating calculations and determining potential data points required for said calculations.
 
+..* Interfaces needed include access to MVNU’s CS server (for storing files and use of databases) as well as an interface to a web browser, which is readily available on nearly all computers.
+
+..* Another limiting factor will be the users’ level of understanding of the concept of solar panels. Users will be required to have a basic understanding of solar panels to be able to understand the data requirements. 
+
+..* This project does not seem have any limiting factors when referring to scheduling apart from the developers' ability to devote time to development.
+
+..* This project should be fully rolled out before the end of May 2023.
