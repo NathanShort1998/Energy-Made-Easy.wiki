@@ -10,4 +10,10 @@ Potential users, customers, and domain experts. I will contact some select frien
 
 # 2. User Requirements
 ## <u>User Objectives</u>
-### Must haves:
+### <i> Must haves: </i>
+* Must have an easy-to-read format/structure
+* Must be able to enter variables (volts, wattage, cost, size, etc.) easily
+* Must be able to add new panels
+* Must be able to remove undesired panels
+* Must have clear instructions on how to use the tool
+* Must be able to have multiple projects per person
