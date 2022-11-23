@@ -203,12 +203,13 @@ The only restriction I can come up with is the amount of time I will have over t
 ![Diagrams-Use-Case diagram](https://user-images.githubusercontent.com/78101459/203663003-968a3da7-57e3-431e-beec-206bd7840680.jpg)
 
 ## Sequence Diagrams
-![Diagrams-Fetching_Proj](https://user-images.githubusercontent.com/78101459/203663002-ec63659c-618e-456f-b41c-3be0432519ec.jpg)
 ![Diagrams-Create_Profile](https://user-images.githubusercontent.com/78101459/203663004-73e5cc32-5953-4ee5-8c27-cbab42913179.jpg)
+![Diagrams-Create_Proj](https://user-images.githubusercontent.com/78101459/203663008-525be220-0863-427c-a9b6-9d83cd1afd04.jpg)
+![Diagrams-Updating_Proj](https://user-images.githubusercontent.com/78101459/203663007-c834fbf9-a2a0-44f0-9d88-889dee74e25e.jpg)
+![Diagrams-Fetching_Proj](https://user-images.githubusercontent.com/78101459/203663002-ec63659c-618e-456f-b41c-3be0432519ec.jpg)
 ![Diagrams-Print_Report](https://user-images.githubusercontent.com/78101459/203663005-510aa307-74ad-4f6b-af5e-dfb471b80b41.jpg)
 ![Diagrams-Delete_Proj](https://user-images.githubusercontent.com/78101459/203663006-93889e8b-c50a-4343-9dbe-8a079be41170.jpg)
-![Diagrams-Updating_Proj](https://user-images.githubusercontent.com/78101459/203663007-c834fbf9-a2a0-44f0-9d88-889dee74e25e.jpg)
-![Diagrams-Create_Proj](https://user-images.githubusercontent.com/78101459/203663008-525be220-0863-427c-a9b6-9d83cd1afd04.jpg)
+
 
 
 
