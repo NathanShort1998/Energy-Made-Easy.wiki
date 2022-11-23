@@ -163,7 +163,7 @@ This project will require accessing the MVNU C.S. server, as well as interfacing
 
 I will also need to use to use WinSCP to help locate and move files from my system to the server.
 
-# Non-Functional Requirements
+# 5. Non-Functional Requirements
 
 ## <u> Hardware Constraints </u>
 
@@ -197,7 +197,7 @@ This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS
 
 The only restriction I can come up with is the amount of time I will have over the next several months to work on this project
 
-# <u> System Models </u>
+# <u> 6. System Models </u>
 
 ## Sequence Diagrams
 ![Diagrams-Create_Profile](https://user-images.githubusercontent.com/78101459/203663004-73e5cc32-5953-4ee5-8c27-cbab42913179.jpg)
