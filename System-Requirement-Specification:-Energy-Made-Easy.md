@@ -44,7 +44,7 @@ This system’s user community will include everyone from novice hobbyists to ci
 
 <b> Dependencies with other Requirements </b> – This requirement will be independent of the others. This is foundational for all others to function.
 
-##2. Create a new project
+## 2. Create a new project
 
 <b> Description </b> – Users will be able to create a new project to keep different construction plans separate.
 
