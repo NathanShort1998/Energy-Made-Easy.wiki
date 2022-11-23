@@ -31,12 +31,12 @@ This system’s user community will include everyone from novice hobbyists to ci
 
 # 3. Functional / System Requirements
 1. Users will make an account
-i.	Description – New users will be required to create a profile/account.
-ii.	Inputs – Email, Fname (first name), Lname (last name), User_Name, Password.
-iii.	Outputs – The database will have a new entry in the Users table.
-iv.	Criticality – High criticality. This is required to keep projects from being seen by the wrong users.
-v.	Risks – If a user tries to make an account without any of the input fields, then this will simply not work. I can make every input field (when creating an account) required.
-vi.	Dependencies with other Requirements – This requirement will be independent of the others. This is foundational for all others to function.
+Description – New users will be required to create a profile/account.
+Inputs – Email, Fname (first name), Lname (last name), User_Name, Password.
+Outputs – The database will have a new entry in the Users table.
+Criticality – High criticality. This is required to keep projects from being seen by the wrong users.
+Risks – If a user tries to make an account without any of the input fields, then this will simply not work. I can make every input field (when creating an account) required.
+Dependencies with other Requirements – This requirement will be independent of the others. This is foundational for all others to function.
 
 2. Create a new project
 i.	Description – Users will be able to create a new project to keep different construction plans separate.
