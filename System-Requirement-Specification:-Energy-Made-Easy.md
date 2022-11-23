@@ -199,9 +199,6 @@ The only restriction I can come up with is the amount of time I will have over t
 
 # <u> System Models </u>
 
-## Use-case Diagram
-![Diagrams-Use-Case diagram](https://user-images.githubusercontent.com/78101459/203663003-968a3da7-57e3-431e-beec-206bd7840680.jpg)
-
 ## Sequence Diagrams
 ![Diagrams-Create_Profile](https://user-images.githubusercontent.com/78101459/203663004-73e5cc32-5953-4ee5-8c27-cbab42913179.jpg)
 ![Diagrams-Create_Proj](https://user-images.githubusercontent.com/78101459/203663008-525be220-0863-427c-a9b6-9d83cd1afd04.jpg)
@@ -210,12 +207,24 @@ The only restriction I can come up with is the amount of time I will have over t
 ![Diagrams-Print_Report](https://user-images.githubusercontent.com/78101459/203663005-510aa307-74ad-4f6b-af5e-dfb471b80b41.jpg)
 ![Diagrams-Delete_Proj](https://user-images.githubusercontent.com/78101459/203663006-93889e8b-c50a-4343-9dbe-8a079be41170.jpg)
 
+# <u> 7. Operational Scenarios </u>
 
 
+# <u> 8. Appendices </u>
 
+<b> Putty </b> – Program that allows interaction directly from a developers’ computer with the software of a server. 
 
+<b> WinSCP </b> – Program that allows developers to easily upload files from their system to a server, and vice versa. 
 
+<b> HTTPS </b> – Hyper Text Transport Protocol Secure – is a safer way to make GET and POST requests on the internet. 
 
+<b> OS </b> – Operating System – Software that controls how devices operate. 
+
+<b> IOS </b> – IPhone Operating System – The unique operating system used in iPhones.
+
+<b> MacOS </b> – Mac Operating System – The unique operating system used on Macbooks.
+
+<b> Linux </b> – Operating system that supports the Android operating system. Very reliable and widely used.
 
 
 
