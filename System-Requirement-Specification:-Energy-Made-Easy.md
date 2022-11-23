@@ -209,6 +209,8 @@ The only restriction I can come up with is the amount of time I will have over t
 
 # <u> 7. Operational Scenarios </u>
 
+## Use-case Diagram
+![Diagrams-Use-Case diagram](https://user-images.githubusercontent.com/78101459/203663003-968a3da7-57e3-431e-beec-206bd7840680.jpg)
 
 # <u> 8. Appendices </u>
 
