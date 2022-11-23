@@ -175,8 +175,11 @@ This system requires no memory on a user’s device to operate fully, as nothing
 
 ## <u> System Environment Requirements </u>
 
+Some standards that need to be met are the use of HTTPS in the web browser, the program must allow users to make Insert, Update, and Delete requests to the server.
+
 ## <u> Security Requirements </u>
 
+The user will need permission to make requests to the database, which will be provided by my username and password. This will be in the PHP code, which is invisible to users.
 
 ## <u> Reliability </u>
 
@@ -193,6 +196,17 @@ This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS
 ## <u> Development Process Constraints </u>
 
 The only restriction I can come up with is the amount of time I will have over the next several months to work on this project
+
+# <u> System Models </u>
+![Diagrams-Fetching_Proj](https://user-images.githubusercontent.com/78101459/203663002-ec63659c-618e-456f-b41c-3be0432519ec.jpg)
+![Diagrams-Use-Case diagram](https://user-images.githubusercontent.com/78101459/203663003-968a3da7-57e3-431e-beec-206bd7840680.jpg)
+![Diagrams-Create_Profile](https://user-images.githubusercontent.com/78101459/203663004-73e5cc32-5953-4ee5-8c27-cbab42913179.jpg)
+![Diagrams-Print_Report](https://user-images.githubusercontent.com/78101459/203663005-510aa307-74ad-4f6b-af5e-dfb471b80b41.jpg)
+![Diagrams-Delete_Proj](https://user-images.githubusercontent.com/78101459/203663006-93889e8b-c50a-4343-9dbe-8a079be41170.jpg)
+![Diagrams-Updating_Proj](https://user-images.githubusercontent.com/78101459/203663007-c834fbf9-a2a0-44f0-9d88-889dee74e25e.jpg)
+![Diagrams-Create_Proj](https://user-images.githubusercontent.com/78101459/203663008-525be220-0863-427c-a9b6-9d83cd1afd04.jpg)
+
+
 
 
 
