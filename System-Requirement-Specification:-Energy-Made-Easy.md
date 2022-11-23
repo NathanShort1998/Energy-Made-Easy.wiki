@@ -152,7 +152,51 @@ To aid in development, however, the database interface will be necessary for dia
 ## <u> Hardware Interfaces </u>
 
 Hardware interfaces used can be a phone, laptop, or desktop that the user decides to use to access the system.
+
 ## <u> Communication Interfaces </u>
 
+The only network interfaces required for use and development will be access to the internet and the MVNU C.S. server’s accessibility to the internet.
+
 ## <u> Software Interface</u>
+
+This project will require accessing the MVNU C.S. server, as well as interfacing with the database on the server. I will use Putty for this.
+
+I will also need to use to use WinSCP to help locate and move files from my system to the server.
+
+# Non-Functional Requirements
+
+## <u> Hardware Constraints </u>
+
+This system requires a device with access to a web browser to run, as well as some sort of connection to a network to access the internet / server.
+
+## <u> Performance Requirements </u>
+
+This system requires no memory on a user’s device to operate fully, as nothing is saved on the user’s device. All the information will be saved in the database on the server.
+
+## <u> System Environment Requirements </u>
+
+## <u> Security Requirements </u>
+
+
+## <u> Reliability </u>
+
+This system must have as high of a reliability as possible. Preferably, I would like ~99% reliability most of the time.
+
+## <u> Maintenance </u>
+
+The system will be designed in a way that can allow the ability to add more variables to be saved in the database, make use of a log-in system, and will be designed to remove entries in the database that are no longer wanted.
+
+## <u> Portability </u>
+
+This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS that supports web browser capabilities.
+
+## <u> Development Process Constraints </u>
+
+The only restriction I can come up with is the amount of time I will have over the next several months to work on this project
+
+
+
+
+
+
 
