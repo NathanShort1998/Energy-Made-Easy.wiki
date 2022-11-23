@@ -30,7 +30,8 @@ This system will be hosted on the MVNU C.S. server, but most of the functionalit
 This system’s user community will include everyone from novice hobbyists to civil engineers designing solar farms. The system will require very little knowledge of computer systems, but will require base-knowledge of solar panels and electricity. Therefore, one of the features will be a guide explaining how to use the site, and what it does.
 
 # 3. Functional / System Requirements
-1. Users will make an account
+## 1. Users will make an account
+
 Description – New users will be required to create a profile/account.
 Inputs – Email, Fname (first name), Lname (last name), User_Name, Password.
 Outputs – The database will have a new entry in the Users table.
