@@ -32,75 +32,117 @@ This system’s user community will include everyone from novice hobbyists to ci
 # 3. Functional / System Requirements
 ## 1. Users will make an account
 
-Description – New users will be required to create a profile/account.
+<b> Description </b> – New users will be required to create a profile/account.
 
-Inputs – Email, Fname (first name), Lname (last name), User_Name, Password.
+<b> Inputs </b> – Email, Fname (first name), Lname (last name), User_Name, Password.
 
-Outputs – The database will have a new entry in the Users table.
+<b> Outputs </b> – The database will have a new entry in the Users table.
 
-Criticality – High criticality. This is required to keep projects from being seen by the wrong users.
+<b> Criticality </b> – High criticality. This is required to keep projects from being seen by the wrong users.
 
-Risks – If a user tries to make an account without any of the input fields, then this will simply not work. I can make every input field (when creating an account) required.
+<b> Risks </b> – If a user tries to make an account without any of the input fields, then this will simply not work. I can make every input field (when creating an account) required.
 
-Dependencies with other Requirements – This requirement will be independent of the others. This is foundational for all others to function.
+<b> Dependencies with other Requirements </b> – This requirement will be independent of the others. This is foundational for all others to function.
 
-2. Create a new project
-i.	Description – Users will be able to create a new project to keep different construction plans separate.
-ii.	Inputs – Project_Name.
-iii.	Output – A new entry in the Project table in the Database. Each entry will also be given a Project_ID.
-iv.	Criticality – This requirement has a high criticality. 
-v.	Risks – If the user does not enter a project name, or an invalid name, this could keep the new project from being created. I could inform users what is acceptable. I can also check their inputs and keep them from using invalid names.
-vi.	Dependencies with other Requirements – This requirement needs the ‘Account’ requirement to be functional.
+##2. Create a new project
 
-3. Loading a saved project
-i.	Description – Returning users will be able to retrieve previous projects from the database.
-ii.	Inputs – Project_ID.
-iii.	Output – The system will display all the entries with the corresponding Project_ID in the Panel table.
-iv.	Criticality – This has extremely high criticality. Without being able to retrieve previous projects, the quality of life for users would be so low, they may not return.
-v.	Risks – If the system cannot load previous saves, it would make users re-enter all the panel information every time they want to leave and come back to that project. I can make sure the Project_ID exists, as well as if there are any entries in the Panel table.
-vi.	Dependencies with other Requirements – This requirement needs the ‘Account’ feature working. All data in the database needs an associated account to be inserted whatsoever.
+<b> Description </b> – Users will be able to create a new project to keep different construction plans separate.
 
-4. User adds a new entry for panels 
-i.	Description – The user clicks a button with the “+” symbol on it to enter new information into the database.
-ii.	Inputs – A single mouse click.
-iii.	Output – There will be a new panel entry container.
-iv.	Criticality – Extremely high criticality. This is what will allow users to enter more than one panel into a project.
-v.	Risks – If this does not work, then the usefulness of this tool is gone. I can make sure this button works well.
-vi.	Dependencies with other Requirements – This requirement needs the ‘Account’ requirement to be functioning. Each panel entry requires information derived from the user’s account.
+<b> Inputs </b> – Project_Name.
 
-5. User removes a panel entry
-i.	Description – A user can hit a button with the “-” symbol that will remove a particular panel entry
-ii.	Inputs – A click of the mouse.
-iii.	Output – The panel entries will have one less entry in the array.
-iv.	Criticality – Medium criticality. This would raise quality of life, but there are ways to work around this.
-v.	Risks – If this does not work, there would be many unnecessary entries. I can make sure this button is refined to make sure there are not any hiccups.
-vi.	Dependencies with other Requirements – This requirement does not have a foundational requirement.
+<b> Output </b> – A new entry in the Project table in the Database. Each entry will also be given a Project_ID.
 
-6. User hits “Calculate”
-i.	Description – Once the user wants to receive a report of the panels currently entered on screen, the user will hit a clearly titled “Calculate.”
-ii.	Inputs – A click of a button, the array of current panel entries, number of hours of sunlight in the project’s area.
-iii.	Output – A report of the amount of electricity calculated, including Kilowatt hours, number of panels, amount of money the electricity is worth.
-iv.	Criticality – Extremely high criticality. This is literally the entire point of this project.
-v.	Risks – Incorrectly input variables, missing variables, incorrect calculations.
-vi.	Dependencies with other Requirements – This requires the ‘Account’ requirement to be working as well as the ‘New Project’ requirement 
+<b> Criticality </b> – This requirement has a high criticality. 
 
-7. Savable PDF file
-i.	Description – When the report is generated, the information is displayed in a PDF file which the user can save to their device, or sent to their email.
-ii.	Inputs – Calculations from the “Calculate” function, the user’s email.
-iii.	Output – A filled out PDF document displaying all the information related to the current project.
-iv.	Criticality – Medium criticality. This is not mission-critical, but this would also make quality of life much better for users.
-v.	Risks – Inaccurate coding, overwhelming amounts of data being put into the report.
-vi.	Dependencies with other Requirements – The ‘Account’, ‘Create Project’, ‘Adding Entry’, and ‘Calculate’ requirements are all foundational to this requirement.
+<b> Risks </b> – If the user does not enter a project name, or an invalid name, this could keep the new project from being created. I could inform users what is acceptable. I can also check their inputs and keep them from using invalid names.
 
-8. Deleting a project
-i.	Description – Users will be able to view all their projects, and have a “Delete” option to remove that project from the database.
-ii.	Inputs – User information and a click from the user.
-iii.	Output – The database is updated to remove all the entries related to the unwanted project. I also will 
-iv.	Criticality – Medium to low criticality. This is just to keep the database cleaned out.
-v.	Risks – The code could have the wrong index in an array and remove the wrong project from the list of projects the user has access to.
-vi.	Dependencies with other Requirements – This requires the ‘Account’ requirement working to be able to access the correct project names, indexes, etc.
+<b> Dependencies with other Requirements </b> – This requirement needs the ‘Account’ requirement to be functional.
 
+## 3. Loading a saved project
 
+<b> Description </b> – Returning users will be able to retrieve previous projects from the database.
+
+<b> Inputs </b> – Project_ID.
+
+<b> Output </b> – The system will display all the entries with the corresponding Project_ID in the Panel table.
+
+<b> Criticality </b> – This has extremely high criticality. Without being able to retrieve previous projects, the quality of life for users would be so low, they may not return.
+
+<b> Risks </b> – If the system cannot load previous saves, it would make users re-enter all the panel information every time they want to leave and come back to that project. I can make sure the Project_ID exists, as well as if there are any entries in the Panel table.
+
+<b> Dependencies with other Requirements  </b>– This requirement needs the ‘Account’ feature working. All data in the database needs an associated account to be inserted whatsoever.
+
+## 4. User adds a new entry for panels 
+
+<b> Description </b> – The user clicks a button with the “+” symbol on it to enter new information into the database.
+
+<b> Inputs </b> – A single mouse click.
+
+<b> Output </b> – There will be a new panel entry container.
+
+<b> Criticality </b> – Extremely high criticality. This is what will allow users to enter more than one panel into a project.
+
+<b> Risks </b> – If this does not work, then the usefulness of this tool is gone. I can make sure this button works well.
+
+<b> Dependencies with other Requirements </b> – This requirement needs the ‘Account’ requirement to be functioning. Each panel entry requires information derived from the user’s account.
+
+## 5. User removes a panel entry
+
+<b> Description </b> – A user can hit a button with the “-” symbol that will remove a particular panel entry
+
+<b> Inputs </b> – A click of the mouse.
+
+<b> Output </b> – The panel entries will have one less entry in the array.
+
+<b> Criticality </b> – Medium criticality. This would raise quality of life, but there are ways to work around this.
+
+<b> Risks </b> – If this does not work, there would be many unnecessary entries. I can make sure this button is refined to make sure there are not any hiccups.
+
+<b> Dependencies with other Requirements </b> – This requirement does not have a foundational requirement.
+
+## 6. User hits “Calculate”
+
+<b> Description </b> – Once the user wants to receive a report of the panels currently entered on screen, the user will hit a clearly titled “Calculate.”
+
+<b> Inputs </b> – A click of a button, the array of current panel entries, number of hours of sunlight in the project’s area.
+
+<b> Output </b> – A report of the amount of electricity calculated, including Kilowatt hours, number of panels, amount of money the electricity is worth.
+
+<b> Criticality </b> – Extremely high criticality. This is literally the entire point of this project.
+
+<b> Risks </b> – Incorrectly input variables, missing variables, incorrect calculations.
+
+<b> Dependencies with other Requirements </b> – This requires the ‘Account’ requirement to be working as well as the ‘New Project’ requirement 
+
+## 7. Savable PDF file
+
+<b> Description </b> – When the report is generated, the information is displayed in a PDF file which the user can save to their device, or sent to their email.
+
+<b> Inputs </b> – Calculations from the “Calculate” function, the user’s email.
+
+<b> Output </b> – A filled out PDF document displaying all the information related to the current project.
+
+<b> Criticality </b> – Medium criticality. This is not mission-critical, but this would also make quality of life much better for users.
+
+<b> Risks </b> – Inaccurate coding, overwhelming amounts of data being put into the report.
+
+<b> Dependencies with other Requirements </b> – The ‘Account’, ‘Create Project’, ‘Adding Entry’, and ‘Calculate’ requirements are all foundational to this requirement.
+
+## 8. Deleting a project
+
+<b> Description </b> – Users will be able to view all their projects, and have a “Delete” option to remove that project from the database.
+
+<b> Inputs </b> – User information and a click from the user.
+
+<b> Output </b> – The database is updated to remove all the entries related to the unwanted project. I also will 
+
+<b> Criticality </b> – Medium to low criticality. This is just to keep the database cleaned out.
+
+<b> Risks </b> – The code could have the wrong index in an array and remove the wrong project from the list of projects the user has access to.
+
+<b> Dependencies with other Requirements </b> – This requires the ‘Account’ requirement working to be able to access the correct project names, indexes, etc.
+
+# 4.
 
 
 
