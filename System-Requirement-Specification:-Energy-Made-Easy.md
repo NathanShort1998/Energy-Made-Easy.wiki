@@ -142,8 +142,17 @@ This system’s user community will include everyone from novice hobbyists to ci
 
 <b> Dependencies with other Requirements </b> – This requires the ‘Account’ requirement working to be able to access the correct project names, indexes, etc.
 
-# 4.
+# 4. Interface Requirements
+## <u> User Interfaces </u>
 
+For the user, the only user interfaces necessary for this system is going to be the web interface, which is available on most devices.
 
+To aid in development, however, the database interface will be necessary for diagnostics of commands sent from the user. The other interface I could require, possibly, are log files to help diagnose any errors or inconsistencies I come across.
 
+## <u> Hardware Interfaces </u>
+
+Hardware interfaces used can be a phone, laptop, or desktop that the user decides to use to access the system.
+## <u> Communication Interfaces </u>
+
+## <u> Software Interface</u>
 
