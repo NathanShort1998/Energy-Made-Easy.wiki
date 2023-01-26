@@ -12,6 +12,7 @@ Potential users, customers, and domain experts. I will contact some select frien
 ## <u>User Objectives</u>
 
 ### <i> Must haves: </i>
+* Build project as a PWA.
 * Must have an easy-to-read format/structure.
 * Easy to enter variables (volts, wattage, cost, size, etc.).
 * Able to add, remove, and edit panels.
@@ -23,7 +24,6 @@ Potential users, customers, and domain experts. I will contact some select frien
 * Clear instructions on how to use the tool.
 
 ### <i> Wish-list: </i>
-* Build project as a PWA (Due to not knowing how, I don't want to attempt learning it on my senior project).
 * Have a page with more information and statistics on solar panels.
 
 ## Similar System Information
@@ -234,6 +234,8 @@ The only restriction I can come up with is the amount of time I will have over t
 <b> MacOS </b> – Mac Operating System – The unique operating system used on Macbooks.
 
 <b> Linux </b> – Operating system that supports the Android operating system. Very reliable and widely used.
+
+<b> PWA </b> - Progressive Web App. These are special Web Applications that are smaller, support push-notifications, and are more easily displayed on mobile devices.
 
 
 
