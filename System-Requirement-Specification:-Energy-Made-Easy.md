@@ -171,7 +171,7 @@ This system requires a device with access to a web browser to run, as well as so
 
 ## <u> Performance Requirements </u>
 
-This system requires no memory on a user’s device to operate fully, as nothing is saved on the user’s device. All the information will be saved in the database on the server.
+This system requires no memory on a user’s device to operate fully, <i><u> unless the user wishes to save a project summary in the form of a PDF.</u></i> All the information about projects will be saved in the database on the server.
 
 ## <u> System Environment Requirements </u>
 
@@ -192,6 +192,10 @@ The system will be designed in a way that can allow the ability to add more vari
 ## <u> Portability </u>
 
 This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS that supports web browser capabilities.
+
+## <u> Extensibility </u>
+
+<i><u>I cannot think of any other systems this program will interact with.</u></i>
 
 ## <u> Development Process Constraints </u>
 
