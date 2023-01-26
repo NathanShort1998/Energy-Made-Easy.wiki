@@ -24,6 +24,7 @@ Potential users, customers, and domain experts. I will contact some select frien
 
 ### <i> Wish-list: </i>
 * Build project as a PWA (Due to not knowing how, I don't want to attempt learning it on my senior project).
+* Have a page with more information and statistics on solar panels.
 
 ## Similar System Information
 This system will be hosted on the MVNU C.S. server, but most of the functionality will be host-sided. The only other system this program will interface with is the Database on the server. This is necessary to support the project-saving functionality.
