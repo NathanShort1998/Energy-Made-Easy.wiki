@@ -12,18 +12,18 @@ Potential users, customers, and domain experts. I will contact some select frien
 ## <u>User Objectives</u>
 
 ### <i> Must haves: </i>
-* Must have an easy-to-read format/structure
-* Easy to enter variables (volts, wattage, cost, size, etc.)
-* Able to add, remove, and edit panels
-* Must have a secure login system for organization
+* Must have an easy-to-read format/structure.
+* Easy to enter variables (volts, wattage, cost, size, etc.).
+* Able to add, remove, and edit panels.
+* Must have a secure login system for organization.
 
 ### <i> Like to haves: </i>
 * Create a savable PDF report that the user can save to their device.
-* Must be able to have multiple projects per person
-* Clear instructions on how to use the tool
+* Must be able to have multiple projects per person.
+* Clear instructions on how to use the tool.
 
 ### <i> Wish-list: </i>
-* Build project as a PWA (Due to not knowing how, I don't want to attempt learning it on my senior project)
+* Build project as a PWA (Due to not knowing how, I don't want to attempt learning it on my senior project).
 
 ## Similar System Information
 This system will be hosted on the MVNU C.S. server, but most of the functionality will be host-sided. The only other system this program will interface with is the Database on the server. This is necessary to support the project-saving functionality.
