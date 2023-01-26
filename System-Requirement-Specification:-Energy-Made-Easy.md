@@ -22,6 +22,7 @@ Potential users, customers, and domain experts. I will contact some select frien
 * Create a savable PDF report that the user can save to their device.
 * Must be able to have multiple projects per person.
 * Clear instructions on how to use the tool.
+* Can send recovery email in case users lose their password.
 
 ### <i> Wish-list: </i>
 * Have a page with more information and statistics on solar panels.
@@ -198,7 +199,7 @@ This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS
 
 ## <u> Extensibility </u>
 
-<i><u>I cannot think of any other systems this program will interact with.</u></i>
+<i><u>The only systems this program will interact with is the MVNU server, and maybe a system to send an email to users who forget their password. </u></i>
 
 ## <u> Development Process Constraints </u>
 
