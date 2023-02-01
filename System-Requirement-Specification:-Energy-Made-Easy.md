@@ -236,7 +236,7 @@ The only restriction I can come up with is the amount of time I will have over t
 
 <b> Linux </b> – Operating system that supports the Android operating system. Very reliable and widely used.
 
-<b> PWA </b> - Progressive Web App. These are special Web Applications that are smaller, support push-notifications, and are more easily displayed on mobile devices.
+<b> PWA </b> – Progressive Web App. These are special Web Applications that are smaller, support push-notifications, and are more easily displayed on mobile devices.
 
 
 
