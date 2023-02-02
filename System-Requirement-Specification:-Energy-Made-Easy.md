@@ -199,7 +199,7 @@ This system will be supported on IOS, MacOS, Android, Windows, Linux, and any OS
 
 ## <u> Extensibility </u>
 
-<i><u>The only systems this program will interact with is the MVNU server, and maybe a system to send an email to users who forget their password. </u></i>
+<i>The only systems this program will interact with is the MVNU server, and maybe a system to send an email to users who forget their password. </i>
 
 ## <u> Development Process Constraints </u>
 
