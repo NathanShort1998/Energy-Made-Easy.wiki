@@ -59,6 +59,40 @@ Erroneous output:
 * The system accepts incorrect/erroneous values.
 
 # Component Tests
+Testing whole components is relatively easy to do. Controlling what we put in as inputs and how we interact with the system, we should expect a specific outcome to occur.
+
+Parameter Interfaces:
+The Create Account page and Project Editing page are the two pages where parameters required to be checked when entering information into the database. One could argue that the login page is as well, but nothing is being written into the database.
+*Testing with new users will allow me to test how intuitive the input values are.
+*Putting erroneous inputs for different inputs will show me where my code breaks, and where more error proofing is needed.
+
+Completely clearing the database and using isolated data entries will allow me to check that at each step of the process that the same information is received on each page. 
+
 # System Tests
+1. I intend to insert a large amount of information into the different relations in the database as to simulate large-scale use, and then test if the system is able to present the correct data regardless of the size of the database.
+2. I will develop use-case situations that will test as many situations as possible to assure that the system is working as intended. These are a few examples of ideas I've come up with to test all aspects of the system:
+* User creates account
+* User creates account and logs in
+* User creates account, logs in, creates new project
+* User creates account, logs in, creates new project, and saves one panel going to the print screen
+* User creates account, logs in, creates new project, and saves multiple panels, going to the print screen
+* User creates account, logs in, creates new project, and saves the PDF to their system
+* User logs into their pre-made account
+* User logs into their pre-made account and creates a new project
+* User logs into their pre-made account, creates a new project, and saves one panel by going to the print screen
+* User logs into their pre-made account, creates a new project, and saves multiple panels by going to the print screen
+* User logs into their pre-made account, accesses a previously made project, and saves one panel by going to the print screen
+* User logs into their pre-made account, accesses a previously made project, adding/ removing several panels, and saves one panel by going to the print screen
+* User logs into their pre-made account, accesses a previously made project, and saves multiple panels by going to the print screen
+* User logs into their pre-made account, accesses a previously made project, adds several panels, removes several panels, and saves multiple panels by going to the print screen
+* User logs into their pre-made account, deletes a project
+* User logs into their pre-made account, accesses a pre-made project, calculates the project's output, and saves the PDF summary to their computer.
+
+
 # User / Customer Tests
+These are the steps I will use to check that the entire system in functioning as intended:
+1. I will check that data is being sent properly by following along with users (as they first experience the program) in the database to make sure the data is being assigned correctly.
+2. I will take notes on how the user THINKS the system functions and responds to see if there is a common thread. For example, if they feel that an input field is not clear on what can or can not go in it, I'll know I need to add an explanation in the system.
+3. I could ask someone who is & is not familiar with the system to perform specific actions to test how intuitive the system is.
+
 # Performance Tests
