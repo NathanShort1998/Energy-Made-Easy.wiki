@@ -1,5 +1,6 @@
 # Unit Tests
 ## 1. User Credentials
+
 An object in this case is the entry into the _projectusers_ table in the database. Instead if each piece of data, I've chosen to use whole entries, as this speeds up testing since several pieces of data are often associated together. CreateAccount(), Login(), GetInfo(), GeneratePage(), and PrintPage() are the functions dealing with user's personal information.
 
 CreateAccount() test cases:
@@ -24,6 +25,7 @@ PrintPage() test cases:
 * Checking if intentionally incorrect information displays incorrectly
 
 ## 2. Project Information
+
 For these tests, project information includes the project ID, username, project name, and hours_of_sun. These tests require a user's profile to be made. This means that all these test cases should be tested with the various conditions of the User Credentials. This information is used in the following functions: GeneratePage(), CreateProject(), AddPanel(), RemovePanel(), Calculate(), and PrintPage(). All of these functions operate using a little automatically generated information based on the User's Credentials, except for the project's name and hours_of_sun.
 
 GeneratePage() Calculate(), and PrintPage() test cases:
