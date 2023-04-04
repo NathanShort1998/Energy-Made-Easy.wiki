@@ -70,7 +70,7 @@ Desired output should look like:
 Erroneous output: 
 * The system accepts incorrect/erroneous values.
 
-# Component Tests
+## 3. Component Tests
 Testing whole components is relatively easy to do. Controlling what we put in as inputs and how we interact with the system, we should expect a specific outcome to occur.
 
 Parameter Interfaces:
@@ -80,7 +80,7 @@ The Create Account page and Project Editing page are the two pages where paramet
 
 Completely clearing the database and using isolated data entries will allow me to check that at each step of the process that the same information is received on each page. 
 
-# System Tests
+## 4. System Tests
 1. I intend to insert a large amount of information into the different relations in the database as to simulate large-scale use, and then test if the system is able to present the correct data regardless of the size of the database.
 2. I will develop use-case situations that will test as many situations as possible to assure that the system is working as intended. These are a few examples of ideas I've come up with to test all aspects of the system:
 * User creates account
@@ -101,7 +101,7 @@ Completely clearing the database and using isolated data entries will allow me t
 * User logs into their pre-made account, accesses a pre-made project, calculates the project's output, and saves the PDF summary to their computer.
 
 
-# User / Customer Tests
+## 5. User / Customer Tests
 These are the steps I will use to check that the entire system in functioning as intended:
 1. I will check that data is being sent properly by following along with users (as they first experience the program) in the database to make sure the data is being assigned correctly.
 2. I will take notes on how the user THINKS the system functions and responds to see if there is a common thread. For example, if they feel that an input field is not clear on what can or can not go in it, I'll know I need to add an explanation in the system.
@@ -121,7 +121,7 @@ I plan to have the test users perform the following list of actions to test the 
 11. Click the "Calculate" button.
 12. Log out
 
-# Performance Tests
+## 6. Performance Tests
 1. To test the stress limit of the system, I plan to simultaneously submit large amounts of panels to be saved to the database at one time. This will require multiple machines and users to input potentially hundreds of lines of panels to stress the system as much as possible. 
 2. There is not much I can plan for when it comes to connectivity issues. I can test the system's response to sudden connection loss by forcing a restart or shutdown while the queries are being processed to see how it handles the sudden drop.
 3. I plan to populate the project table with hundreds of projects for dozens of users with hundreds of panels for each project. I will then call the a random project to see if the system can handle a call requiring a lot of searching through memory in the database. This may require putting an index on the Project_ID attribute in the project and panel tables.
