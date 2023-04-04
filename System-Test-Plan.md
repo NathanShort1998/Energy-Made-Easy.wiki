@@ -3,7 +3,7 @@
 
 An object in this case is the entry into the _projectusers_ table in the database. Instead if each piece of data, I've chosen to use whole entries, as this speeds up testing since several pieces of data are often associated together. CreateAccount(), Login(), GetInfo(), GeneratePage(), and PrintPage() are the functions dealing with user's personal information.
 
-CreateAccount() test cases:
+1. CreateAccount() test cases:
 * Inserting accurate/intended input 
 * Inserting incomplete creds; missing inputs (first name, last name, etc.)
 * Inserting invalid inputs (numbers in place of strings, strings in place of numbers, etc.)
@@ -14,7 +14,7 @@ Output for _accurate_ information should be:
 Output for _inaccurate_ information should be:
 * Error should be thrown describing if the inputs are invalid
 
-Login() test cases:
+2. Login() test cases:
 * Checking wrong information (username/password) during Login
 * Checking correct information (username/password) during Login
 
@@ -24,7 +24,7 @@ Output for _correct_ login info:
 Output for _incorrect_ login info:
 * Error is thrown telling the user their username/password is incorrect
 
-GetInfo() test cases:
+3. GetInfo() test cases:
 * Checking if intentionally correct information is displayed correctly
 * Checking if intentionally incorrect information displays incorrectly
 
@@ -34,7 +34,7 @@ Correct output should be:
 Erroneous output should be:
 * The page will not load correctly, leading to excluding information. 
 
-GeneratePage() test cases:
+4. GeneratePage() test cases:
 * Checking if intentionally correct information is displayed correctly
 * Checking if intentionally incorrect information displays incorrectly
 
@@ -44,7 +44,7 @@ Desired output:
 Erroneous output:
 * Page will not load or will display incorrect information
 
-PrintPage() test cases:
+5. PrintPage() test cases:
 * Checking if intentionally correct information is displayed correctly
 * Checking if intentionally incorrect information displays incorrectly
 
