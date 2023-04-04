@@ -1,5 +1,5 @@
 # Unit Tests
-# 1. User Credentials
+### User Credentials
 
 An object in this case is the entry into the _projectusers_ table in the database. Instead if each piece of data, I've chosen to use whole entries, as this speeds up testing since several pieces of data are often associated together. CreateAccount(), Login(), GetInfo(), GeneratePage(), and PrintPage() are the functions dealing with user's personal information.
 
