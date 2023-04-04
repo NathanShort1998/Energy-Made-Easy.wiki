@@ -105,6 +105,25 @@ Completely clearing the database and using isolated data entries will allow me t
 These are the steps I will use to check that the entire system in functioning as intended:
 1. I will check that data is being sent properly by following along with users (as they first experience the program) in the database to make sure the data is being assigned correctly.
 2. I will take notes on how the user THINKS the system functions and responds to see if there is a common thread. For example, if they feel that an input field is not clear on what can or can not go in it, I'll know I need to add an explanation in the system.
-3. I could ask someone who is & is not familiar with the system to perform specific actions to test how intuitive the system is.
+3. I could ask someone who is familiar with the system and someone who is not familiar with the system to perform specific actions to test how intuitive the system is.
+
+I plan to have the test users perform the following list of actions to test the requirements of the system:
+1. Create an account from the Create Account page.
+2. Attempt to log in with an incorrect password
+3. Log in to your account with the correct password. 
+4. Select the "Create new project" option and then the "Edit selected project" button.
+5. Enter the following inputs in the order they appear: 10, *First Name*, *Last Name*, 1,000, 150, 150, 100, 100, "Meters"
+6. Click the "Calculate" button
+7. On the screen with the calculations, click the "Print Page" button in the top right corner.
+8. Click the "back" arrow twice to go back to the account page with the list of projects.
+9. Click the pre-existing project "Columbus" 
+10. Add any number of panels with various information in the input fields.
+11. Click the "Calculate" button.
+12. Log out
 
 # Performance Tests
+1. To test the stress limit of the system, I plan to simultaneously submit large amounts of panels to be saved to the database at one time. This will require multiple machines and users to input potentially hundreds of lines of panels to stress the system as much as possible. 
+2. There is not much I can plan for when it comes to connectivity issues. I can test the system's response to sudden connection loss by forcing a restart or shutdown while the queries are being processed to see how it handles the sudden drop.
+3. I plan to populate the project table with hundreds of projects for dozens of users with hundreds of panels for each project. I will then call the a random project to see if the system can handle a call requiring a lot of searching through memory in the database. This may require putting an index on the Project_ID attribute in the project and panel tables.
+
+ 
