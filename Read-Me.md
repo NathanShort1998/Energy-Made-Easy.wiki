@@ -1,1 +1,0 @@
-This is Energy Made Easy. It is my senior project. It is a system of files designed to allow users to keep track of groups of solar panels and get an estimate of how much electricity they will make.
